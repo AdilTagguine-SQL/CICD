@@ -5,9 +5,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.chrome.options import Options
 
 def test_login(driver):
-# NETTOYAGE SÉCURITÉ :
-# On supprime les chaînes
-# de caractères secrètes en dur.
+
     url = os.environ.get("APP_URL")
     username = os.environ.get("APP_USER_NAME")
     password = os.environ.get("APP_PASSWORD")

@@ -26,7 +26,7 @@ jobs:
       - name: Étape 4 - Exécuter le test de connexion
         env:
           APP_URL: ${{ secrets.APP_URL }}
-          APP_USERNAME: ${{ secrets.APP_USER_NAME }}
+          APP_USER_NAME: ${{ secrets.APP_USER_NAME }}
           APP_PASSWORD: ${{ secrets.APP_PASSWORD }}
         run: |
           pytest tests/test_connexion.py --html=rapport_execution.html --self-contained-html
